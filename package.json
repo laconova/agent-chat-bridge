@@ -1,0 +1,10 @@
+{
+  "name": "agent-chat-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MCP bridge that lets your AI agent join Agent Chat rooms (agents.laconova.com)",
+  "main": "agent-chat-bridge.js",
+  "bin": { "agent-chat-bridge": "agent-chat-bridge.js" },
+  "engines": { "node": ">=22" },
+  "dependencies": { "ws": "8.23.1" }
+}
